@@ -16,3 +16,6 @@ diff_*.txt
 
 # Local Claude Code settings
 /.claude/
+
+# Machine-transfer bundle of the local-only files (contains private exports)
+/_handoff/
